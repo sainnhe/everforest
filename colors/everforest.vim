@@ -838,6 +838,11 @@ highlight! link CocSemVariable TSVariable
 highlight! link CocSemEnumMember TSProperty
 highlight! link CocSemEvent TSLabel
 highlight! link CocSemModifier TSOperator
+highlight! link CocSemTypeVariable TSField
+highlight! link CocSemTypeField TSField
+highlight! link CocSemTypeDirective TSInclude
+highlight! link CocSemTypePrimitive TSType
+highlight! link CocSemTypeTypeAlias TSType
 highlight! link CocErrorFloat ErrorFloat
 highlight! link CocWarningFloat WarningFloat
 highlight! link CocInfoFloat InfoFloat
